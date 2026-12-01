@@ -3472,5 +3472,278 @@
    "sample_points": 128
   },
   "cases": 22
+ },
+ {
+  "id": "20261201T043427Z-0db32eed68c3-ts",
+  "at": "2026-12-01T04:34:27.676Z",
+  "lang": "ts",
+  "host": "0db32eed68c3",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "node": "v24.22.3",
+   "v8": "13.6.233.17-node.63"
+  },
+  "versions": {
+   "shape": "12.2.9",
+   "zod": "4.5.4",
+   "ajv": "8.20.0",
+   "joi": "18.2.5",
+   "valibot": "1.4.2"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 2,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 30
+ },
+ {
+  "id": "20261201T043453Z-ea12b5414dd4-ts",
+  "at": "2026-12-01T04:34:53.217Z",
+  "lang": "ts",
+  "host": "ea12b5414dd4",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "node": "v24.22.3",
+   "v8": "13.6.233.17-node.63"
+  },
+  "versions": {
+   "shape": "12.2.9",
+   "zod": "4.5.4",
+   "ajv": "8.20.0",
+   "joi": "18.2.5",
+   "valibot": "1.4.2"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 2,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 30
+ },
+ {
+  "id": "20261201T043510Z-1fee8adaf205-ts",
+  "at": "2026-12-01T04:35:10.991Z",
+  "lang": "ts",
+  "host": "1fee8adaf205",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "node": "v24.22.3",
+   "v8": "13.6.233.17-node.63"
+  },
+  "versions": {
+   "shape": "12.2.9",
+   "zod": "4.5.4",
+   "ajv": "8.20.0",
+   "joi": "18.2.5",
+   "valibot": "1.4.2"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 2,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 30
+ },
+ {
+  "id": "20261201T043536Z-0db32eed68c3-go",
+  "at": "2026-12-01T04:35:36.267Z",
+  "lang": "go",
+  "host": "0db32eed68c3",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "go": "go1.25.0",
+   "goarch": "amd64",
+   "goos": "linux"
+  },
+  "versions": {
+   "gojsonschema": "1.2.0",
+   "jsonschema": "6.0.3",
+   "shape": "0.8.11",
+   "validator": "10.30.3"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 1,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 23
+ },
+ {
+  "id": "20261201T043606Z-ea12b5414dd4-go",
+  "at": "2026-12-01T04:36:06.578Z",
+  "lang": "go",
+  "host": "ea12b5414dd4",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "go": "go1.25.0",
+   "goarch": "arm64",
+   "goos": "darwin"
+  },
+  "versions": {
+   "gojsonschema": "1.2.0",
+   "jsonschema": "6.0.3",
+   "shape": "0.8.11",
+   "validator": "10.30.3"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 1,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 23
+ },
+ {
+  "id": "20261201T043629Z-1fee8adaf205-go",
+  "at": "2026-12-01T04:36:29.810Z",
+  "lang": "go",
+  "host": "1fee8adaf205",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "go": "go1.25.0",
+   "goarch": "amd64",
+   "goos": "windows"
+  },
+  "versions": {
+   "gojsonschema": "1.2.0",
+   "jsonschema": "6.0.3",
+   "shape": "0.8.11",
+   "validator": "10.30.3"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 1,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 23
+ },
+ {
+  "id": "20261201T043728Z-0db32eed68c3-rs",
+  "at": "2026-12-01T04:37:28.408Z",
+  "lang": "rs",
+  "host": "0db32eed68c3",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+   "os": "linux",
+   "arch": "x86_64",
+   "profile": "release"
+  },
+  "versions": {
+   "garde": "0.23.0",
+   "jsonschema": "0.52.1",
+   "shape": "0.6.0",
+   "validator": "0.21.0"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 1,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 22
+ },
+ {
+  "id": "20261201T043829Z-ea12b5414dd4-rs",
+  "at": "2026-12-01T04:38:29.819Z",
+  "lang": "rs",
+  "host": "ea12b5414dd4",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+   "os": "macos",
+   "arch": "aarch64",
+   "profile": "release"
+  },
+  "versions": {
+   "garde": "0.23.0",
+   "jsonschema": "0.52.1",
+   "shape": "0.6.0",
+   "validator": "0.21.0"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 1,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 22
+ },
+ {
+  "id": "20261201T043916Z-1fee8adaf205-rs",
+  "at": "2026-12-01T04:39:16.660Z",
+  "lang": "rs",
+  "host": "1fee8adaf205",
+  "commit": "bd703f0b48a7ebb5e9f6628b6ee8d7390f35de7e",
+  "dirty": false,
+  "ref": "main",
+  "runtime": {
+   "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+   "os": "windows",
+   "arch": "x86_64",
+   "profile": "release"
+  },
+  "versions": {
+   "garde": "0.23.0",
+   "jsonschema": "0.52.1",
+   "shape": "0.6.0",
+   "validator": "0.21.0"
+  },
+  "input_hash": "233e564a2bd4",
+  "harness": 1,
+  "policy": {
+   "warmup_ms": 300,
+   "time_ms": 2000,
+   "batch_ms": 1,
+   "min_batches": 10,
+   "sample_points": 128
+  },
+  "cases": 22
  }
 ]

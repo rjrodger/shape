@@ -1,19 +1,32 @@
 # Latest measurements
 
-Generated 2026-11-01T04:29:29.696Z from 115 run(s). Times are median nanoseconds per operation; lower is better.
+Generated 2026-12-01T04:39:31.098Z from 124 run(s). Times are median nanoseconds per operation; lower is better.
 
-## go on github:windows-x64
+## go on github:linux-x64
 
-Host `1fee8adaf205`: AMD EPYC 9V74 80-Core Processor, 4 cores, win32/x64. Last run 2026-11-01 (cases `233e564a2bd4`).
+Host `0db32eed68c3`: AMD EPYC 7763 64-Core Processor, 4 cores, linux/x64. Last run 2026-12-01 (cases `233e564a2bd4`).
 
 | case | shape | validator | jsonschema | gojsonschema | shape / fastest |
 |---|---:|---:|---:|---:|---:|
-| flat | 167 ns | 344 ns | 2.6 µs | 7.0 µs | 1.0× |
-| nested | 352 ns | 1.1 µs | 5.2 µs | 11.2 µs | 1.0× |
-| array | 4.1 µs | 16.0 µs | 89.0 µs | 227.2 µs | 1.0× |
-| bounds | 422 ns | 697 ns | 4.2 µs | 7.7 µs | 1.0× |
-| invalid | 2.0 µs | – | 5.2 µs | 15.0 µs | 1.0× |
-| large | 930 ns | 2.3 µs | 23.4 µs | 75.8 µs | 1.0× |
+| flat | 170 ns | 309 ns | 1.8 µs | 5.7 µs | 1.0× |
+| nested | 361 ns | 990 ns | 3.7 µs | 9.0 µs | 1.0× |
+| array | 4.3 µs | 13.4 µs | 63.7 µs | 177.2 µs | 1.0× |
+| bounds | 481 ns | 779 ns | 3.3 µs | 5.6 µs | 1.0× |
+| invalid | 1.5 µs | – | 3.9 µs | 11.4 µs | 1.0× |
+| large | 1.1 µs | 2.1 µs | 16.7 µs | 62.7 µs | 1.0× |
+
+## go on github:windows-x64
+
+Host `1fee8adaf205`: AMD EPYC 9V74 80-Core Processor, 4 cores, win32/x64. Last run 2026-12-01 (cases `233e564a2bd4`).
+
+| case | shape | validator | jsonschema | gojsonschema | shape / fastest |
+|---|---:|---:|---:|---:|---:|
+| flat | 189 ns | 351 ns | 2.8 µs | 8.0 µs | 1.0× |
+| nested | 383 ns | 1.2 µs | 5.7 µs | 12.7 µs | 1.0× |
+| array | 4.5 µs | 17.5 µs | 98.4 µs | 254.6 µs | 1.0× |
+| bounds | 527 ns | 818 ns | 4.7 µs | 7.9 µs | 1.0× |
+| invalid | 2.4 µs | – | 5.6 µs | 16.2 µs | 1.0× |
+| large | 1.1 µs | 2.6 µs | 25.1 µs | 82.6 µs | 1.0× |
 
 ## go on linux-xeon-sandbox
 
@@ -43,16 +56,16 @@ Host `e39798b4ebbc`: Intel(R) Xeon(R) Processor @ 2.80GHz, 4 cores, linux/x64. L
 
 ## go on github:macos-arm64
 
-Host `ea12b5414dd4`: Apple M1 (Virtual), 3 cores, darwin/arm64. Last run 2026-11-01 (cases `233e564a2bd4`).
+Host `ea12b5414dd4`: Apple M1 (Virtual), 3 cores, darwin/arm64. Last run 2026-12-01 (cases `233e564a2bd4`).
 
 | case | shape | validator | jsonschema | gojsonschema | shape / fastest |
 |---|---:|---:|---:|---:|---:|
-| flat | 129 ns | 252 ns | 1.3 µs | 3.9 µs | 1.0× |
-| nested | 258 ns | 827 ns | 3.9 µs | 8.9 µs | 1.0× |
-| array | 3.1 µs | 11.0 µs | 58.5 µs | 140.7 µs | 1.0× |
-| bounds | 309 ns | 442 ns | 2.3 µs | 4.4 µs | 1.0× |
-| invalid | 1.0 µs | – | 2.7 µs | 9.5 µs | 1.0× |
-| large | 904 ns | 2.1 µs | 12.7 µs | 52.3 µs | 1.0× |
+| flat | 144 ns | 264 ns | 1.8 µs | 5.7 µs | 1.0× |
+| nested | 323 ns | 1.0 µs | 3.8 µs | 7.1 µs | 1.0× |
+| array | 3.3 µs | 11.8 µs | 68.4 µs | 150.8 µs | 1.0× |
+| bounds | 338 ns | 469 ns | 2.3 µs | 5.1 µs | 1.0× |
+| invalid | 1.0 µs | – | 2.9 µs | 8.1 µs | 1.0× |
+| large | 784 ns | 1.7 µs | 13.0 µs | 53.5 µs | 1.0× |
 
 ## go on github:linux-x64
 
@@ -67,18 +80,31 @@ Host `f2c2ec319f42`: AMD EPYC 9V74 80-Core Processor, 4 cores, linux/x64. Last r
 | invalid | 1.0 µs | – | 3.1 µs | 8.5 µs | 1.0× |
 | large | 787 ns | 1.6 µs | 12.3 µs | 46.4 µs | 1.0× |
 
-## rs on github:windows-x64
+## rs on github:linux-x64
 
-Host `1fee8adaf205`: AMD EPYC 9V74 80-Core Processor, 4 cores, win32/x64. Last run 2026-11-01 (cases `233e564a2bd4`).
+Host `0db32eed68c3`: AMD EPYC 7763 64-Core Processor, 4 cores, linux/x64. Last run 2026-12-01 (cases `233e564a2bd4`).
 
 | case | shape | garde | validator | jsonschema | shape / fastest |
 |---|---:|---:|---:|---:|---:|
-| flat | 72 ns | 6 ns | 19 ns | 176 ns | 11.5× |
-| nested | 139 ns | 28 ns | 145 ns | 356 ns | 5.0× |
-| array | 1.6 µs | 189 ns | 670 ns | 5.1 µs | 8.2× |
-| bounds | 360 ns | 31 ns | 30 ns | 196 ns | 11.8× |
-| invalid | 1.4 µs | – | – | 128 ns | 11.2× |
-| large | 396 ns | 43 ns | 71 ns | 1.7 µs | 9.2× |
+| flat | 81 ns | 11 ns | 17 ns | 167 ns | 7.3× |
+| nested | 145 ns | 38 ns | 98 ns | 336 ns | 3.8× |
+| array | 1.7 µs | 292 ns | 611 ns | 5.4 µs | 5.9× |
+| bounds | 313 ns | 33 ns | 32 ns | 184 ns | 9.8× |
+| invalid | 801 ns | – | – | 133 ns | 6.0× |
+| large | 411 ns | 52 ns | 61 ns | 1.8 µs | 7.9× |
+
+## rs on github:windows-x64
+
+Host `1fee8adaf205`: AMD EPYC 9V74 80-Core Processor, 4 cores, win32/x64. Last run 2026-12-01 (cases `233e564a2bd4`).
+
+| case | shape | garde | validator | jsonschema | shape / fastest |
+|---|---:|---:|---:|---:|---:|
+| flat | 105 ns | 8 ns | 19 ns | 201 ns | 13.6× |
+| nested | 186 ns | 28 ns | 133 ns | 435 ns | 6.7× |
+| array | 1.9 µs | 241 ns | 735 ns | 6.0 µs | 7.7× |
+| bounds | 414 ns | 32 ns | 35 ns | 302 ns | 12.9× |
+| invalid | 1.3 µs | – | – | 159 ns | 8.4× |
+| large | 444 ns | 39 ns | 70 ns | 2.0 µs | 11.3× |
 
 ## rs on linux-xeon-sandbox
 
@@ -108,16 +134,16 @@ Host `e39798b4ebbc`: Intel(R) Xeon(R) Processor @ 2.80GHz, 4 cores, linux/x64. L
 
 ## rs on github:macos-arm64
 
-Host `ea12b5414dd4`: Apple M1 (Virtual), 3 cores, darwin/arm64. Last run 2026-11-01 (cases `233e564a2bd4`).
+Host `ea12b5414dd4`: Apple M1 (Virtual), 3 cores, darwin/arm64. Last run 2026-12-01 (cases `233e564a2bd4`).
 
 | case | shape | garde | validator | jsonschema | shape / fastest |
 |---|---:|---:|---:|---:|---:|
-| flat | 59 ns | 13 ns | 15 ns | 205 ns | 4.6× |
-| nested | 120 ns | 29 ns | 109 ns | 310 ns | 4.1× |
-| array | 1.5 µs | 226 ns | 529 ns | 4.9 µs | 6.4× |
-| bounds | 210 ns | 24 ns | 24 ns | 159 ns | 8.9× |
-| invalid | 758 ns | – | – | 103 ns | 7.4× |
-| large | 461 ns | 43 ns | 69 ns | 1.7 µs | 10.8× |
+| flat | 68 ns | 8 ns | 15 ns | 138 ns | 8.8× |
+| nested | 141 ns | 26 ns | 97 ns | 268 ns | 5.4× |
+| array | 1.6 µs | 188 ns | 451 ns | 4.4 µs | 8.6× |
+| bounds | 251 ns | 22 ns | 23 ns | 144 ns | 11.2× |
+| invalid | 758 ns | – | – | 96 ns | 7.9× |
+| large | 441 ns | 35 ns | 59 ns | 1.5 µs | 12.5× |
 
 ## rs on github:linux-x64
 
@@ -132,18 +158,31 @@ Host `f2c2ec319f42`: AMD EPYC 9V74 80-Core Processor, 4 cores, linux/x64. Last r
 | invalid | 627 ns | – | – | 110 ns | 5.7× |
 | large | 296 ns | 38 ns | 46 ns | 1.4 µs | 7.8× |
 
-## ts on github:windows-x64
+## ts on github:linux-x64
 
-Host `1fee8adaf205`: AMD EPYC 9V74 80-Core Processor, 4 cores, win32/x64. Last run 2026-11-01 (cases `233e564a2bd4`).
+Host `0db32eed68c3`: AMD EPYC 7763 64-Core Processor, 4 cores, linux/x64. Last run 2026-12-01 (cases `233e564a2bd4`).
 
 | case | shape | zod | ajv | joi | valibot | shape / fastest |
 |---|---:|---:|---:|---:|---:|---:|
-| flat | 260 ns | 111 ns | 25 ns | 2.0 µs | 460 ns | 10.5× |
-| nested | 966 ns | 298 ns | 54 ns | 6.5 µs | 1.2 µs | 18.1× |
-| array | 8.7 µs | 4.7 µs | 745 ns | 91.3 µs | 15.7 µs | 11.7× |
-| bounds | 1.2 µs | 625 ns | 63 ns | 2.8 µs | 683 ns | 18.4× |
-| invalid | 2.2 µs | 3.2 µs | 54 ns | 2.9 µs | 2.0 µs | 40.6× |
-| large | 1.4 µs | 2.4 µs | 457 ns | 22.8 µs | 8.6 µs | 3.1× |
+| flat | 240 ns | 92 ns | 26 ns | 1.7 µs | 452 ns | 9.1× |
+| nested | 840 ns | 282 ns | 52 ns | 5.8 µs | 908 ns | 16.1× |
+| array | 8.5 µs | 4.3 µs | 745 ns | 78.2 µs | 15.4 µs | 11.4× |
+| bounds | 860 ns | 627 ns | 68 ns | 2.6 µs | 662 ns | 12.7× |
+| invalid | 1.8 µs | 2.6 µs | 36 ns | 2.4 µs | 1.8 µs | 51.1× |
+| large | 1.4 µs | 2.0 µs | 424 ns | 19.2 µs | 8.3 µs | 3.4× |
+
+## ts on github:windows-x64
+
+Host `1fee8adaf205`: AMD EPYC 9V74 80-Core Processor, 4 cores, win32/x64. Last run 2026-12-01 (cases `233e564a2bd4`).
+
+| case | shape | zod | ajv | joi | valibot | shape / fastest |
+|---|---:|---:|---:|---:|---:|---:|
+| flat | 285 ns | 104 ns | 26 ns | 1.8 µs | 456 ns | 10.9× |
+| nested | 859 ns | 282 ns | 55 ns | 5.9 µs | 946 ns | 15.5× |
+| array | 8.5 µs | 4.4 µs | 750 ns | 82.7 µs | 16.1 µs | 11.3× |
+| bounds | 897 ns | 625 ns | 65 ns | 2.7 µs | 608 ns | 13.8× |
+| invalid | 1.9 µs | 3.0 µs | 36 ns | 2.7 µs | 1.8 µs | 52.3× |
+| large | 1.5 µs | 2.0 µs | 452 ns | 20.1 µs | 8.2 µs | 3.2× |
 
 ## ts on linux-xeon-sandbox
 
@@ -173,16 +212,16 @@ Host `e39798b4ebbc`: Intel(R) Xeon(R) Processor @ 2.80GHz, 4 cores, linux/x64. L
 
 ## ts on github:macos-arm64
 
-Host `ea12b5414dd4`: Apple M1 (Virtual), 3 cores, darwin/arm64. Last run 2026-11-01 (cases `233e564a2bd4`).
+Host `ea12b5414dd4`: Apple M1 (Virtual), 3 cores, darwin/arm64. Last run 2026-12-01 (cases `233e564a2bd4`).
 
 | case | shape | zod | ajv | joi | valibot | shape / fastest |
 |---|---:|---:|---:|---:|---:|---:|
-| flat | 212 ns | 101 ns | 26 ns | 1.3 µs | 460 ns | 8.1× |
-| nested | 725 ns | 252 ns | 56 ns | 4.7 µs | 923 ns | 12.8× |
-| array | 6.8 µs | 4.9 µs | 852 ns | 58.4 µs | 16.9 µs | 7.9× |
-| bounds | 634 ns | 561 ns | 71 ns | 1.8 µs | 620 ns | 8.9× |
-| invalid | 1.3 µs | 1.8 µs | 43 ns | 1.6 µs | 1.5 µs | 29.9× |
-| large | 1.2 µs | 1.9 µs | 518 ns | 16.7 µs | 8.0 µs | 2.4× |
+| flat | 267 ns | 113 ns | 28 ns | 1.3 µs | 414 ns | 9.7× |
+| nested | 617 ns | 304 ns | 57 ns | 4.5 µs | 916 ns | 10.8× |
+| array | 6.7 µs | 4.4 µs | 717 ns | 63.2 µs | 15.6 µs | 9.4× |
+| bounds | 694 ns | 526 ns | 72 ns | 2.0 µs | 620 ns | 9.7× |
+| invalid | 1.2 µs | 1.7 µs | 40 ns | 1.5 µs | 1.5 µs | 30.9× |
+| large | 1.3 µs | 1.8 µs | 504 ns | 16.1 µs | 7.3 µs | 2.5× |
 
 ## ts on github:linux-x64
 
@@ -201,6 +240,12 @@ Host `f2c2ec319f42`: AMD EPYC 9V74 80-Core Processor, 4 cores, linux/x64. Last r
 
 Shape's median per case on every run, with the 95th percentile after it, newest last; a cell is filled only when the run measured the case as it is defined now.
 
+## go on github:linux-x64
+
+| run | commit | shape | flat | nested | array | bounds | invalid | large |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-01 04:35 | `bd703f0` | 0.8.11 | 170 ns · 178 ns | 361 ns · 371 ns | 4.3 µs · 4.3 µs | 481 ns · 491 ns | 1.5 µs · 2.5 µs | 1.1 µs · 1.1 µs |
+
 ## go on github:windows-x64
 
 | run | commit | shape | flat | nested | array | bounds | invalid | large |
@@ -213,6 +258,7 @@ Shape's median per case on every run, with the 95th percentile after it, newest 
 | 2026-09-03 16:53 | `7e8ad9d` | 0.5.2 | 176 ns · 195 ns | 374 ns · 410 ns | 4.7 µs · 5.1 µs | 438 ns · 473 ns | 2.3 µs · 2.8 µs | 1.1 µs · 1.1 µs |
 | 2026-10-01 04:39 | `2826b78` | 0.5.3 | 161 ns · 201 ns | 338 ns · 363 ns | 4.1 µs · 4.2 µs | 408 ns · 433 ns | 2.4 µs · 3.4 µs | 1.0 µs · 1.1 µs |
 | 2026-11-01 04:26 | `7d1e8c2` | 0.5.3 | 167 ns · 186 ns | 352 ns · 387 ns | 4.1 µs · 4.4 µs | 422 ns · 450 ns | 2.0 µs · 2.6 µs | 930 ns · 1.0 µs |
+| 2026-12-01 04:36 | `bd703f0` | 0.8.11 | 189 ns · 199 ns | 383 ns · 397 ns | 4.5 µs · 4.8 µs | 527 ns · 576 ns | 2.4 µs · 2.8 µs | 1.1 µs · 1.2 µs |
 
 ## go on linux-xeon-sandbox
 
@@ -253,6 +299,7 @@ Shape's median per case on every run, with the 95th percentile after it, newest 
 | 2026-09-03 16:52 | `7e8ad9d` | 0.5.2 | 132 ns · 322 ns | 273 ns · 679 ns | 3.3 µs · 8.0 µs | 319 ns · 728 ns | 1.1 µs · 2.2 µs | 917 ns · 2.3 µs |
 | 2026-10-01 04:38 | `2826b78` | 0.5.3 | 130 ns · 184 ns | 273 ns · 355 ns | 3.3 µs · 5.4 µs | 289 ns · 395 ns | 948 ns · 4.0 µs | 833 ns · 1.3 µs |
 | 2026-11-01 04:25 | `7d1e8c2` | 0.5.3 | 129 ns · 335 ns | 258 ns · 676 ns | 3.1 µs · 8.5 µs | 309 ns · 779 ns | 1.0 µs · 2.3 µs | 904 ns · 2.4 µs |
+| 2026-12-01 04:36 | `bd703f0` | 0.8.11 | 144 ns · 353 ns | 323 ns · 817 ns | 3.3 µs · 8.6 µs | 338 ns · 842 ns | 1.0 µs · 2.7 µs | 784 ns · 2.3 µs |
 
 ## go on github:linux-x64
 
@@ -271,6 +318,12 @@ Shape's median per case on every run, with the 95th percentile after it, newest 
 | 2026-10-01 04:38 | `2826b78` | 0.5.3 | 170 ns · 173 ns | 349 ns · 362 ns | 4.1 µs · 4.2 µs | 418 ns · 429 ns | 1.5 µs · 2.4 µs | 958 ns · 988 ns |
 | 2026-11-01 04:25 | `7d1e8c2` | 0.5.3 | 127 ns · 130 ns | 265 ns · 273 ns | 3.2 µs · 3.3 µs | 314 ns · 323 ns | 1.0 µs · 1.5 µs | 787 ns · 806 ns |
 
+## rs on github:linux-x64
+
+| run | commit | shape | flat | nested | array | bounds | invalid | large |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-01 04:37 | `bd703f0` | 0.6.0 | 81 ns · 82 ns | 145 ns · 152 ns | 1.7 µs · 1.8 µs | 313 ns · 322 ns | 801 ns · 809 ns | 411 ns · 419 ns |
+
 ## rs on github:windows-x64
 
 | run | commit | shape | flat | nested | array | bounds | invalid | large |
@@ -282,6 +335,7 @@ Shape's median per case on every run, with the 95th percentile after it, newest 
 | 2026-09-03 16:56 | `7e8ad9d` | 0.2.0 | 82 ns · 87 ns | 149 ns · 162 ns | 1.5 µs · 1.6 µs | 385 ns · 400 ns | 1.3 µs · 1.3 µs | 404 ns · 432 ns |
 | 2026-10-01 04:42 | `2826b78` | 0.2.1 | 87 ns · 92 ns | 142 ns · 251 ns | 1.6 µs · 2.9 µs | 357 ns · 1.0 µs | 1.2 µs · 2.1 µs | 401 ns · 1.2 µs |
 | 2026-11-01 04:29 | `7d1e8c2` | 0.2.1 | 72 ns · 79 ns | 139 ns · 147 ns | 1.6 µs · 1.6 µs | 360 ns · 373 ns | 1.4 µs · 2.8 µs | 396 ns · 596 ns |
+| 2026-12-01 04:39 | `bd703f0` | 0.6.0 | 105 ns · 111 ns | 186 ns · 194 ns | 1.9 µs · 1.9 µs | 414 ns · 436 ns | 1.3 µs · 1.4 µs | 444 ns · 460 ns |
 
 ## rs on linux-xeon-sandbox
 
@@ -307,6 +361,7 @@ Shape's median per case on every run, with the 95th percentile after it, newest 
 | 2026-09-03 16:54 | `7e8ad9d` | 0.2.0 | 55 ns · 135 ns | 119 ns · 270 ns | 1.4 µs · 3.4 µs | 233 ns · 870 ns | 751 ns · 2.1 µs | 461 ns · 1.1 µs |
 | 2026-10-01 04:41 | `2826b78` | 0.2.1 | 53 ns · 112 ns | 111 ns · 206 ns | 1.5 µs · 2.4 µs | 220 ns · 467 ns | 784 ns · 1.3 µs | 498 ns · 850 ns |
 | 2026-11-01 04:28 | `7d1e8c2` | 0.2.1 | 59 ns · 142 ns | 120 ns · 279 ns | 1.5 µs · 4.1 µs | 210 ns · 612 ns | 758 ns · 2.1 µs | 461 ns · 1.0 µs |
+| 2026-12-01 04:38 | `bd703f0` | 0.6.0 | 68 ns · 184 ns | 141 ns · 357 ns | 1.6 µs · 4.2 µs | 251 ns · 846 ns | 758 ns · 2.1 µs | 441 ns · 1.1 µs |
 
 ## rs on github:linux-x64
 
@@ -320,6 +375,12 @@ Shape's median per case on every run, with the 95th percentile after it, newest 
 | 2026-10-01 04:40 | `2826b78` | 0.2.1 | 47 ns · 48 ns | 95 ns · 96 ns | 1.1 µs · 1.1 µs | 254 ns · 256 ns | 868 ns · 873 ns | 243 ns · 252 ns |
 | 2026-11-01 04:26 | `7d1e8c2` | 0.2.1 | 45 ns · 45 ns | 84 ns · 85 ns | 1.1 µs · 1.1 µs | 224 ns · 227 ns | 627 ns · 636 ns | 296 ns · 299 ns |
 
+## ts on github:linux-x64
+
+| run | commit | shape | flat | nested | array | bounds | invalid | large |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-01 04:34 | `bd703f0` | 12.2.9 | 240 ns · 272 ns | 840 ns · 946 ns | 8.5 µs · 9.6 µs | 860 ns · 954 ns | 1.8 µs · 2.1 µs | 1.4 µs · 1.6 µs |
+
 ## ts on github:windows-x64
 
 | run | commit | shape | flat | nested | array | bounds | invalid | large |
@@ -328,6 +389,7 @@ Shape's median per case on every run, with the 95th percentile after it, newest 
 | 2026-09-03 16:51 | `7e8ad9d` | 11.3.2 | 265 ns · 308 ns | 814 ns · 903 ns | 8.5 µs · 9.5 µs | 860 ns · 968 ns | 1.9 µs · 2.1 µs | 1.4 µs · 1.6 µs |
 | 2026-10-01 04:38 | `2826b78` | 11.4.1 | 244 ns · 419 ns | 712 ns · 1.3 µs | 7.7 µs · 14.3 µs | 787 ns · 1.5 µs | 1.7 µs · 3.2 µs | 1.5 µs · 2.3 µs |
 | 2026-11-01 04:24 | `7d1e8c2` | 11.4.1 | 260 ns · 338 ns | 966 ns · 1.2 µs | 8.7 µs · 10.7 µs | 1.2 µs · 1.4 µs | 2.2 µs · 2.6 µs | 1.4 µs · 1.8 µs |
+| 2026-12-01 04:35 | `bd703f0` | 12.2.9 | 285 ns · 469 ns | 859 ns · 952 ns | 8.5 µs · 9.7 µs | 897 ns · 1.0 µs | 1.9 µs · 2.1 µs | 1.5 µs · 1.6 µs |
 
 ## ts on linux-xeon-sandbox
 
@@ -351,6 +413,7 @@ Shape's median per case on every run, with the 95th percentile after it, newest 
 | 2026-09-03 16:51 | `7e8ad9d` | 11.3.2 | 220 ns · 519 ns | 652 ns · 1.6 µs | 7.8 µs · 17.4 µs | 646 ns · 998 ns | 1.2 µs · 3.0 µs | 1.2 µs · 1.8 µs |
 | 2026-10-01 04:37 | `2826b78` | 11.4.1 | 234 ns · 565 ns | 607 ns · 1.2 µs | 6.9 µs · 14.5 µs | 666 ns · 1.1 µs | 1.3 µs · 2.2 µs | 1.3 µs · 2.5 µs |
 | 2026-11-01 04:24 | `7d1e8c2` | 11.4.1 | 212 ns · 671 ns | 725 ns · 2.0 µs | 6.8 µs · 18.7 µs | 634 ns · 2.0 µs | 1.3 µs · 3.8 µs | 1.2 µs · 3.7 µs |
+| 2026-12-01 04:34 | `bd703f0` | 12.2.9 | 267 ns · 740 ns | 617 ns · 1.9 µs | 6.7 µs · 19.4 µs | 694 ns · 2.0 µs | 1.2 µs · 3.6 µs | 1.3 µs · 4.0 µs |
 
 ## ts on github:linux-x64
 
